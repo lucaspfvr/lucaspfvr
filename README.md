@@ -1,10 +1,10 @@
-<img src="./capa.svg" width="100%" alt="Lucas Cézar, desenvolvedor Python. Automação de processos e sistemas internos.">
+<img src="./card.svg" width="100%" alt="Lucas Cézar, desenvolvedor Python. Automação de processos e sistemas internos.">
 
 Bacharel em Sistemas de Informação e Chefe de Setor de Tributos e Arrecadação na administração pública municipal. Desenvolvo, por iniciativa própria, sistemas que substituem rotinas manuais do dia a dia.
 
 Disponível para **vagas remotas como Desenvolvedor Júnior** e projetos de automação.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1c3faa?style=for-the-badge)](https://www.linkedin.com/in/lucas-cezzar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2b3038?style=for-the-badge)](https://www.linkedin.com/in/lucas-cezzar)
 
 ## Projetos
 
@@ -17,9 +17,9 @@ Disponível para **vagas remotas como Desenvolvedor Júnior** e projetos de auto
 
 ## Tecnologias
 
-![Python](https://img.shields.io/badge/Python-1c3faa?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1c3faa?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-1c3faa?style=flat-square&logo=sqlite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1c3faa?style=flat-square&logo=javascript&logoColor=white) ![Git](https://img.shields.io/badge/Git-1c3faa?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1c3faa?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2b3038?style=flat-square&logo=python) ![SQL](https://img.shields.io/badge/SQL-2b3038?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-2b3038?style=flat-square&logo=sqlite) ![JavaScript](https://img.shields.io/badge/JavaScript-2b3038?style=flat-square&logo=javascript) ![Git](https://img.shields.io/badge/Git-2b3038?style=flat-square&logo=git) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2b3038?style=flat-square&logo=githubactions)
 
-![React](https://img.shields.io/badge/React-1c3faa?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1c3faa?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1c3faa?style=flat-square&logo=supabase&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-1c3faa?style=flat-square&logo=cloudflareworkers&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-1c3faa?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1c3faa?style=flat-square&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-2b3038?style=flat-square&logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-2b3038?style=flat-square&logo=typescript) ![Supabase](https://img.shields.io/badge/Supabase-2b3038?style=flat-square&logo=supabase) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-2b3038?style=flat-square&logo=cloudflareworkers) ![HTML](https://img.shields.io/badge/HTML-2b3038?style=flat-square&logo=html5) ![CSS](https://img.shields.io/badge/CSS-2b3038?style=flat-square&logo=css)
 
 ## Trajetória
 
