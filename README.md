@@ -1,14 +1,12 @@
-<img src="./banner.svg" width="100%" alt="Terminal com neofetch: Lucas Cézar, desenvolvedor Python júnior, Biquinhas MG, trabalho remoto, Python, SQL, JavaScript e Git">
+<img src="./capa.svg" width="100%" alt="Lucas Cézar, desenvolvedor Python. Automação de processos e sistemas internos.">
 
-### `$ whoami`
-
-Bacharel em Sistemas de Informação e Chefe de Setor de Tributos e Arrecadação na Prefeitura Municipal de Biquinhas/MG. Desenvolvo, por iniciativa própria, ferramentas que substituem rotinas manuais do dia a dia.
+Bacharel em Sistemas de Informação e Chefe de Setor de Tributos e Arrecadação na administração pública municipal. Desenvolvo, por iniciativa própria, sistemas que substituem rotinas manuais do dia a dia.
 
 Disponível para **vagas remotas como Desenvolvedor Júnior** e projetos de automação.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucas--cezzar-f4b740?style=for-the-badge&labelColor=0c1a1e)](https://www.linkedin.com/in/lucas-cezzar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1c3faa?style=for-the-badge)](https://www.linkedin.com/in/lucas-cezzar)
 
-### `$ ls ~/projetos`
+## Projetos
 
 | Projeto | O que faz | Tecnologias |
 | :-- | :-- | :-- |
@@ -17,19 +15,19 @@ Disponível para **vagas remotas como Desenvolvedor Júnior** e projetos de auto
 | **[Anime&nbsp;Tracker](https://github.com/lucaspfvr/anime-tracker)** | Biblioteca de animes com cadastro, progresso por episódio e perfis públicos. | React, TypeScript, Supabase |
 | **[Disk&nbsp;Menezes](https://github.com/lucaspfvr/disk-menezes)** | Protótipo de gestão de pedidos, entregas e estoque para um disk cerveja. | JavaScript, Cloudflare Workers, Supabase |
 
-### `$ cat tecnologias.txt`
+## Tecnologias
 
-![Python](https://img.shields.io/badge/Python-24474d?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-24474d?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-24474d?style=flat-square&logo=sqlite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-24474d?style=flat-square&logo=javascript&logoColor=white) ![Git](https://img.shields.io/badge/Git-24474d?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24474d?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1c3faa?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1c3faa?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-1c3faa?style=flat-square&logo=sqlite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1c3faa?style=flat-square&logo=javascript&logoColor=white) ![Git](https://img.shields.io/badge/Git-1c3faa?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1c3faa?style=flat-square&logo=githubactions&logoColor=white)
 
-![React](https://img.shields.io/badge/React-24474d?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-24474d?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-24474d?style=flat-square&logo=supabase&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-24474d?style=flat-square&logo=cloudflareworkers&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-24474d?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-24474d?style=flat-square&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-1c3faa?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1c3faa?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1c3faa?style=flat-square&logo=supabase&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-1c3faa?style=flat-square&logo=cloudflareworkers&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-1c3faa?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1c3faa?style=flat-square&logo=css&logoColor=white)
 
-### `$ git log --oneline carreira`
+## Trajetória
 
-```text
-* 2026  publica Mapeamento Urbano e Tributos Docs
-* 2025  assume o Setor de Tributos e Arrecadação
-* 2022  suporte de TI na Opção Sistemas
-* 2017  conclui Sistemas de Informação na Una
-* 2016  ingressa na Prefeitura de Biquinhas
-* 2015  primeiro estágio em TI, na ANI Sistemas
-```
+| Ano | Marco |
+| :-- | :-- |
+| 2026 | Publicação do Mapeamento Urbano e do Tributos Docs |
+| 2025 | Chefia do Setor de Tributos e Arrecadação |
+| 2022 | Suporte de TI na Opção Sistemas |
+| 2017 | Conclusão do bacharelado em Sistemas de Informação, na Una |
+| 2016 | Ingresso na administração pública municipal |
+| 2015 | Primeiro estágio em TI, na ANI Sistemas |
