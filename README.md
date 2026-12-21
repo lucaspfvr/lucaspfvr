@@ -10,7 +10,7 @@ Disponível para **vagas remotas como Desenvolvedor Júnior** e projetos de auto
 
 | Projeto | O que faz | Tecnologias |
 | :-- | :-- | :-- |
-| **[Mapeamento&nbsp;Urbano](https://github.com/lucaspfvr/biqmapa)** | Mapa interativo para desenhar quadras e lotes e consultar a ficha de cada imóvel. Usado pelo setor de engenharia. | Python, PySide6, JavaScript, SQLite |
+| **[Mapeamento&nbsp;Urbano](https://github.com/lucaspfvr/mapeamento-urbano)** | Mapa interativo para desenhar quadras e lotes e consultar a ficha de cada imóvel. Usado pelo setor de engenharia. | Python, PySide6, JavaScript, SQLite |
 | **[Tributos&nbsp;Docs](https://github.com/lucaspfvr/tributos-docs)** | Emissão de avaliações, desdobros e retificações em Word e PDF. Economiza cerca de 5 minutos na geração de cada documento. | Python, Tkinter, SQLite |
 | **[Anime&nbsp;Tracker](https://github.com/lucaspfvr/anime-tracker)** | Biblioteca de animes com cadastro, progresso por episódio e perfis públicos. | React, TypeScript, Supabase |
 | **[Disk&nbsp;Menezes](https://github.com/lucaspfvr/disk-menezes)** | Protótipo de gestão de pedidos, entregas e estoque para um disk cerveja. | JavaScript, Cloudflare Workers, Supabase |
