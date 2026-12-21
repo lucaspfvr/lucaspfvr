@@ -12,10 +12,10 @@ Disponível para **vagas remotas como Desenvolvedor Júnior** e projetos de auto
 
 | Projeto | O que faz | Tecnologias |
 | :-- | :-- | :-- |
-| 🗺️ **[Mapeamento Urbano](https://github.com/lucaspfvr/biqmapa)** | Mapa interativo para desenhar quadras e lotes e consultar a ficha de cada imóvel. Usado pelo setor de engenharia. | Python, PySide6, JavaScript, SQLite |
-| 📄 **[Tributos Docs](https://github.com/lucaspfvr/tributos-docs)** | Emite cerca de 50 documentos oficiais por mês em Word e PDF e economiza cerca de 4 horas de trabalho. | Python, Tkinter, SQLite |
-| 🌸 **[Anime Tracker](https://github.com/lucaspfvr/anime-tracker)** | Biblioteca de animes com cadastro, progresso por episódio e perfis públicos. | React, TypeScript, Supabase |
-| 🍺 **[Disk Menezes](https://github.com/lucaspfvr/disk-menezes)** | Protótipo de gestão de pedidos, entregas e estoque para um disk cerveja. | JavaScript, Cloudflare Workers, Supabase |
+| **[Mapeamento&nbsp;Urbano](https://github.com/lucaspfvr/biqmapa)** | Mapa interativo para desenhar quadras e lotes e consultar a ficha de cada imóvel. Usado pelo setor de engenharia. | Python, PySide6, JavaScript, SQLite |
+| **[Tributos&nbsp;Docs](https://github.com/lucaspfvr/tributos-docs)** | Emissão de avaliações, desdobros e retificações em Word e PDF. Economiza cerca de 5 minutos na geração de cada documento. | Python, Tkinter, SQLite |
+| **[Anime&nbsp;Tracker](https://github.com/lucaspfvr/anime-tracker)** | Biblioteca de animes com cadastro, progresso por episódio e perfis públicos. | React, TypeScript, Supabase |
+| **[Disk&nbsp;Menezes](https://github.com/lucaspfvr/disk-menezes)** | Protótipo de gestão de pedidos, entregas e estoque para um disk cerveja. | JavaScript, Cloudflare Workers, Supabase |
 
 ### `$ cat tecnologias.txt`
 
@@ -28,8 +28,8 @@ Disponível para **vagas remotas como Desenvolvedor Júnior** e projetos de auto
 ```text
 * 2026  publica Mapeamento Urbano e Tributos Docs
 * 2025  assume o Setor de Tributos e Arrecadação
-* 2023  retorna à Prefeitura de Biquinhas
 * 2022  suporte de TI na Opção Sistemas
 * 2017  conclui Sistemas de Informação na Una
+* 2016  ingressa na Prefeitura de Biquinhas
 * 2015  primeiro estágio em TI, na ANI Sistemas
 ```
